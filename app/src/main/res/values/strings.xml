@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Train the brain</string>
+    <string name="hello">Начать</string>
+    <string name="main_fragment_text">Какое-то приветствие</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="text_results">Результаты</string>
+    <string name="button_start_over">Начать заново</string>
+</resources>
